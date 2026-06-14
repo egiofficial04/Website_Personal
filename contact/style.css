@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    min-height:100vh;
+    color:beige;
+}
+
+/* Navbar */
+.navbar{
+    background:rgba(15,23,42,0.8)!important;
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.navbar-brand{
+    color:#38bdf8!important;
+    font-weight:700;
+    font-size:1.3rem;
+}
+
+.nav-link{
+    color:#f8fafc!important;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#38bdf8!important;
+}
+
+.dropdown-menu{
+    background:#1e293b;
+    border:none;
+    border-radius:15px;
+}
+
+.dropdown-item{
+    color:white;
+}
+
+.dropdown-item:hover{
+    background:maroon;
+    color:white;
+}
+
+/* Dark Mode Switch */
+.form-check{
+    background: rgba(255,255,255,0.08);
+    padding:15px 20px;
+    border-radius:15px;
+    display:inline-block;
+    backdrop-filter:blur(10px);
+}
+
+/* Hero Section */
+#home{
+    text-align:center;
+    padding:100px 20px;
+}
+
+#home h1{
+    font-size:3.5rem;
+    font-weight:800;
+    margin-bottom:20px;
+    background:linear-gradient(to right,#38bdf8,#60a5fa,#ffffff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+#home p{
+    font-size:1.2rem;
+    color:maroon;
+    max-width:700px;
+    margin:auto;
+}
+
+/* Card Story */
+.home-content,
+.about-content,
+.contact-content{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:25px;
+    padding:40px;
+    margin-bottom:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    transition:0.4s;
+}
+
+.home-content:hover,
+.about-content:hover,
+.contact-content:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+.contact-info p{
+    margin-bottom:0.85rem;
+    color:#e2e8f0;
+}
+
+.about-content ul{
+    list-style:disc inside;
+    margin-top:1rem;
+}
+
+.about-content h2,
+.contact-content h2{
+    color:maroon;
+    margin-top:1.5rem;
+    margin-bottom:1rem;
+}
+
+.home-content h2{
+    color:maroon;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+.home-content h4{
+    color: maroon;
+    margin-top:30px;
+    margin-bottom:15px;
+}
+
+.home-content p{
+    color:#e2e8f0;
+    line-height:1.9;
+    text-align:justify;
+}
+
+.home-content h6{
+    margin-top:30px;
+    text-align:center;
+    font-size:1.2rem;
+    color:blueviolet;
+    font-style:italic;
+}
+
+/* Search */
+.form-control{
+    border-radius:30px;
+    border:none;
+}
+
+.btn-outline-success{
+    border-radius:30px;
+    border:2px solid #38bdf8;
+    color:#38bdf8;
+}
+
+.btn-outline-success:hover{
+    background:#38bdf8;
+    color:white;
+}
+
+/* Animasi */
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.home-content,
+#home{
+    animation:fadeUp 1s ease;
+}
+
+/* Scrollbar Premium */
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0f172a;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#38bdf8;
+    border-radius:10px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    #home h1{
+        font-size:2.3rem;
+    }
+
+    .home-content{
+        padding:25px;
+    }
+
+    .home-content p{
+        text-align:left;
+    }
+}
