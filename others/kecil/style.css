@@ -1,0 +1,118 @@
+/* Background Website */
+body{
+    background: linear-gradient(
+        135deg,
+        #071330,
+        #0a1f4d,
+        #102c68
+    );
+    min-height: 100vh;
+    color: #e2e8f0;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* Hero Section */
+header.hero{
+    text-align: center;
+    padding: 80px 20px;
+}
+
+header.hero h1, header.hero h2{
+    font-size: 4rem;
+    font-weight: 800;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    background: linear-gradient(
+        90deg,
+        #38bdf8,
+        #7dd3fc,
+        #ffffff
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 30px rgba(56,189,248,0.3);
+}
+
+header.hero p{
+    text-align: center;
+    font-size: 1.4rem;
+    color: #e2e8f0;
+    margin-bottom: 40px;
+    font-weight: 400;
+}
+
+/* Tabel Galeri */
+.table{
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Isi Tabel */
+.table td{
+    padding: 18px;
+    border: none;
+    text-align: center;
+}
+
+/* Foto */
+.table img{
+    width: 220px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid rgba(255,255,255,0.15);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    transition: all .4s ease;
+}
+
+/* Hover Foto */
+.table img:hover{
+    transform: scale(1.08);
+    border-color: #38bdf8;
+    box-shadow: 0 15px 35px rgba(56,189,248,0.5);
+}
+
+/* Search Box */
+.form-control{
+    border-radius: 50px;
+    padding: 12px 20px;
+    background: rgba(255,255,255,0.1);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+.form-control::placeholder{
+    color: #cbd5e1;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    header.hero h1, header.hero h2{
+        font-size: 2.2rem;
+    }
+
+    header.hero p{
+        font-size: 1rem;
+    }
+
+    .table td{
+        display: block;
+        width: 100%;
+    }
+
+    .table img{
+        width: 90%;
+        height: auto;
+        margin: auto;
+    }
+}
